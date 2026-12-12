@@ -33,7 +33,7 @@ Location: Australia
 Education: Master of computer science
 
 Specialization:
-  - Cybersecurity
+  - Cybersecurity Engineer
   - Security Operations Centre (SOC)
   - Threat Detection & Incident Response
   - Cloud Security
