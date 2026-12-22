@@ -154,14 +154,18 @@ My portfolio highlights my passion for identifying threats, strengthening securi
 
 # FEATURED PROJECTS:
 
-| Project | Stack | Description |
-|--------|--------|--------|
-| 🔐 SOC Lab | Microsoft Sentinel / Defender XDR | Home SOC monitoring environment with detection and investigation workflows |
-| ☁️ Zero Trust Lab | Azure + Entra ID | MFA, Conditional Access, and identity security configuration |
-| ⚡ Automation Toolkit | Python + PowerShell | Security automation scripts for admin and monitoring tasks |
-| 🧠 AI / ML Learning Projects | Python + Jupyter | Practical machine learning and AI experimentation |
-| 🌐 Cybersecurity Portfolio | HTML / CSS / JS | Personal cybersecurity branding and portfolio projects |
-| 🛡️ Detection Queries | KQL | Threat hunting and detection queries for cloud and endpoint logs |
+## Featured Cybersecurity Projects
+
+The following projects demonstrate my practical
+cybersecurity experience across four complementary
+security domains.
+
+| Project | Specialisation | Evidence |
+|---|---|---|
+| Microsoft Defender Endpoint Security | EDR, endpoint protection, vulnerability management | [View Project](https://github.com/NajibREZAI/microsoft-defender-endpoint-security) |
+| Microsoft Entra Identity Security | IAM, PIM, MFA, RBAC, Conditional Access | [View Project](https://github.com/NajibREZAI/microsoft-entra-identity-security) |
+| Enterprise Security Architecture | Zero Trust, governance, risk management | [View Project](https://github.com/NajibREZAI/enterprise-security-architecture) |
+| Cybersecurity SOC Portfolio | SIEM, Sentinel, KQL, threat hunting | [View Project](https://github.com/NajibREZAI/Cybersecurity-SOC-Portfolio) |
 
 ---
 # CURRENT OBJECTIVES:
