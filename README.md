@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>
-    Cybersecurity Engineer | Cybersecurity Analyst | SOC Operations | Threat Detection | Cloud Security | Incident Responder
+    Cybersecurity | Security Operations (SOC) | Threat Detection & Incident Response | Microsoft Cloud Security
   </strong>
 </p>
 
@@ -28,9 +28,26 @@
 # WHO AM I:
 
 ```yaml
-Name: Najib Rezai
-Location: Australia
-Education: Master of computer science
+
+I am a cybersecurity professional based in Australia, with two years of enterprise
+IT experience and an academic background in cybersecurity
+and computer science.
+
+My interests include security operations, threat detection,
+incident response, identity security and cloud security.
+
+I have developed practical experience through controlled
+enterprise-style cybersecurity environments, combining
+technical implementation with security risk assessment,
+investigation, troubleshooting and professional documentation.
+
+My portfolio demonstrates both my technical capabilities
+and my understanding of business security requirements.
+
+**Education:** Master of Computer Science (Current)
+
+**Career Focus:** Security Operations, Cybersecurity
+Analysis and Cloud Security.
 
 Specialization:
   - Cybersecurity Engineer
