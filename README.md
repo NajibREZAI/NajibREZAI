@@ -44,9 +44,12 @@ investigation, troubleshooting and professional documentation.
 My portfolio demonstrates both my technical capabilities
 and my understanding of business security requirements.
 
-**Education:** Master of Computer Science (Current)
+Education: 
+- Bachelor of Cyber Security
+- Master of Computer Science (Current) 
 
-**Career Focus:** Security Operations, Cybersecurity
+Career Focus: 
+Security Operations, Cybersecurity
 Analysis and Cloud Security.
 
 Specialization:
